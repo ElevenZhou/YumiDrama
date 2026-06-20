@@ -1,0 +1,527 @@
+:root {
+  color-scheme: dark;
+  --bg: #0b1020;
+  --panel: rgba(15, 22, 44, 0.86);
+  --panel-soft: rgba(21, 30, 58, 0.74);
+  --line: rgba(255, 255, 255, 0.1);
+  --text: #f6f7fb;
+  --muted: #bcc3dc;
+  --accent: #ff5c8a;
+  --accent-soft: #ff8fb0;
+  --accent-2: #7867ff;
+  --success: #3dd9a4;
+  --shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+  font-family: "Inter", "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(circle at top, rgba(120, 103, 255, 0.28), transparent 28%),
+    radial-gradient(circle at bottom right, rgba(255, 92, 138, 0.2), transparent 22%),
+    var(--bg);
+  color: var(--text);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+}
+
+.button-reset {
+  border: 0;
+  cursor: pointer;
+}
+
+.site-page main,
+.app-shell {
+  width: min(1200px, calc(100% - 32px));
+  margin: 0 auto;
+}
+
+.topbar,
+.site-footer {
+  width: min(1200px, calc(100% - 32px));
+  margin: 0 auto;
+}
+
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 24px 0 8px;
+}
+
+.brand {
+  font-size: 1.2rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.topnav {
+  display: flex;
+  gap: 20px;
+  color: var(--muted);
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 24px;
+  align-items: stretch;
+  padding: 48px 0 32px;
+}
+
+.hero-copy,
+.hero-preview,
+.section,
+.phone-frame,
+.side-card {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 28px;
+  box-shadow: var(--shadow);
+}
+
+.hero-copy {
+  padding: 40px;
+}
+
+.eyebrow {
+  margin: 0 0 12px;
+  font-size: 0.82rem;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--accent-soft);
+}
+
+.hero-copy h1,
+.player-hero h1 {
+  margin: 0;
+  font-size: clamp(2.2rem, 5vw, 4rem);
+  line-height: 1.08;
+}
+
+.hero-text,
+.player-copy,
+.feature-card p,
+.show-card p,
+.device-card li,
+.site-footer,
+.side-card p,
+.bullet-list,
+.recommendation-meta p {
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.hero-actions,
+.cta-row,
+.player-badges,
+.tab-row,
+.progress-meta,
+.module-heading,
+.phone-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.primary-button,
+.secondary-button,
+.pill-button,
+.tab,
+.episode-button,
+.text-button,
+.ghost-link {
+  border-radius: 999px;
+  transition: 0.2s ease;
+}
+
+.primary-button,
+.secondary-button,
+.pill-button,
+.tab,
+.episode-button,
+.ghost-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.primary-button,
+.secondary-button,
+.pill-button,
+.ghost-link {
+  padding: 12px 18px;
+}
+
+.primary-button {
+  background: linear-gradient(135deg, var(--accent), #ff8c55);
+  color: white;
+}
+
+.secondary-button,
+.pill-button,
+.ghost-link,
+.tab,
+.episode-button {
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--text);
+  border: 1px solid var(--line);
+}
+
+.text-button {
+  background: transparent;
+  color: var(--accent-soft);
+  padding: 0;
+}
+
+.hero-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  list-style: none;
+  padding: 0;
+  margin: 32px 0 0;
+}
+
+.hero-metrics li,
+.preview-card,
+.show-card,
+.feature-card,
+.device-card,
+.player-card,
+.module,
+.side-card {
+  background: var(--panel-soft);
+  border: 1px solid var(--line);
+}
+
+.hero-metrics li {
+  padding: 18px;
+  border-radius: 22px;
+}
+
+.hero-metrics strong {
+  display: block;
+  font-size: 1.6rem;
+}
+
+.hero-preview {
+  padding: 28px;
+  display: grid;
+  gap: 18px;
+}
+
+.preview-card,
+.show-card,
+.feature-card,
+.device-card,
+.player-card,
+.module,
+.side-card {
+  padding: 22px;
+  border-radius: 24px;
+}
+
+.preview-card strong,
+.show-card h3,
+.feature-card h3,
+.device-card h3,
+.module-heading h2,
+.side-card h2 {
+  display: block;
+  margin: 10px 0;
+}
+
+.preview-web {
+  background: linear-gradient(160deg, rgba(120, 103, 255, 0.25), rgba(12, 18, 39, 0.94));
+}
+
+.preview-mobile {
+  background: linear-gradient(160deg, rgba(255, 92, 138, 0.22), rgba(12, 18, 39, 0.94));
+}
+
+.section {
+  margin-bottom: 24px;
+  padding: 32px;
+}
+
+.section-heading h2,
+.module-heading h2,
+.side-card h2 {
+  margin: 0;
+}
+
+.card-grid,
+.feature-grid,
+.device-grid {
+  display: grid;
+  gap: 18px;
+}
+
+.card-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.feature-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.device-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.show-card {
+  min-height: 220px;
+}
+
+.show-tag {
+  display: inline-flex;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+  font-size: 0.85rem;
+}
+
+.show-card footer {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 32px;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.sunset {
+  background: linear-gradient(160deg, rgba(255, 140, 85, 0.28), rgba(17, 22, 40, 0.92));
+}
+
+.starlight {
+  background: linear-gradient(160deg, rgba(120, 103, 255, 0.28), rgba(17, 22, 40, 0.92));
+}
+
+.noir {
+  background: linear-gradient(160deg, rgba(61, 217, 164, 0.16), rgba(17, 22, 40, 0.92));
+}
+
+.site-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 0 32px;
+}
+
+.app-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+}
+
+.app-shell {
+  display: grid;
+  grid-template-columns: minmax(0, 420px) minmax(280px, 1fr);
+  gap: 24px;
+  padding: 32px 0;
+}
+
+.phone-frame {
+  padding: 20px;
+}
+
+.player-hero {
+  padding: 28px;
+  border-radius: 28px;
+  background: linear-gradient(180deg, rgba(255, 92, 138, 0.22), rgba(17, 24, 47, 0.92));
+  border: 1px solid var(--line);
+}
+
+.status-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--muted);
+  font-size: 0.82rem;
+}
+
+.player-panel {
+  margin-top: 16px;
+  display: grid;
+  gap: 16px;
+}
+
+.video-surface {
+  position: relative;
+  border-radius: 24px;
+  overflow: hidden;
+  min-height: 280px;
+  background: linear-gradient(180deg, rgba(120, 103, 255, 0.2), rgba(0, 0, 0, 0.55));
+}
+
+.video-gradient {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at top, rgba(255, 255, 255, 0.18), transparent 35%),
+    linear-gradient(180deg, rgba(255, 92, 138, 0.45), rgba(13, 19, 40, 0.95));
+}
+
+.video-overlay {
+  position: relative;
+  min-height: 280px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 12px;
+  padding: 24px;
+}
+
+.progress-block {
+  margin-top: 18px;
+}
+
+.progress-track {
+  width: 100%;
+  height: 8px;
+  margin-top: 10px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+  overflow: hidden;
+}
+
+.progress-value {
+  display: block;
+  height: 100%;
+  width: 12%;
+  background: linear-gradient(90deg, var(--accent), var(--accent-2));
+}
+
+.tab-row {
+  justify-content: flex-start;
+}
+
+.tab {
+  padding: 10px 16px;
+}
+
+.tab.active,
+.episode-button.active {
+  background: rgba(255, 92, 138, 0.18);
+  border-color: rgba(255, 92, 138, 0.4);
+}
+
+.episode-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.episode-button {
+  min-height: 62px;
+  padding: 10px;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.episode-button small {
+  color: var(--muted);
+}
+
+.episode-button.locked {
+  opacity: 0.66;
+}
+
+.recommendation-list {
+  display: grid;
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.recommendation-card {
+  display: grid;
+  grid-template-columns: 84px 1fr auto;
+  gap: 14px;
+  padding: 14px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--line);
+}
+
+.recommendation-cover {
+  border-radius: 16px;
+  background: linear-gradient(160deg, rgba(255, 92, 138, 0.25), rgba(120, 103, 255, 0.3));
+  min-height: 92px;
+}
+
+.recommendation-meta h3 {
+  margin: 0 0 6px;
+}
+
+.side-panel {
+  display: grid;
+  gap: 16px;
+  align-content: start;
+}
+
+.bullet-list {
+  margin: 0;
+  padding-left: 18px;
+}
+
+@media (max-width: 980px) {
+  .hero,
+  .app-shell,
+  .card-grid,
+  .device-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .feature-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 720px) {
+  .topbar,
+  .site-footer {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .hero-copy,
+  .hero-preview,
+  .section,
+  .phone-frame,
+  .side-card {
+    padding: 22px;
+  }
+
+  .hero-metrics,
+  .episode-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .recommendation-card {
+    grid-template-columns: 1fr;
+  }
+}

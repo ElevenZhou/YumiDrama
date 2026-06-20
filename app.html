@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>YumiDrama | H5 / App 原型</title>
+    <meta
+      name="description"
+      content="YumiDrama H5 与 App 风格原型，包含推荐、剧集详情、分集解锁、收藏与继续观看体验。"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body class="app-page">
+    <main class="app-shell">
+      <section class="phone-frame">
+        <div class="phone-topbar">
+          <a href="./index.html" class="ghost-link">返回官网</a>
+          <span class="status-pill">H5 / App Prototype</span>
+        </div>
+
+        <div class="player-hero" id="playerHero">
+          <div>
+            <p class="eyebrow" id="dramaCategory">豪门逆袭</p>
+            <h1 id="dramaTitle">晚风替身计划</h1>
+            <p class="player-copy" id="dramaSummary">
+              车祸醒来后，她被迫以替身身份回到豪门，在 48 小时内完成命运逆袭。
+            </p>
+          </div>
+          <div class="player-badges">
+            <span id="episodeBadge">第 1 集 · 免费</span>
+            <span id="episodeDuration">01:20</span>
+          </div>
+        </div>
+
+        <section class="player-panel">
+          <div class="player-card">
+            <div class="video-surface">
+              <div class="video-gradient"></div>
+              <div class="video-overlay">
+                <span class="status-pill">正在播放</span>
+                <strong id="episodeTitle">第 1 集：替身归来</strong>
+                <p id="episodeHook">一份错误的 DNA 报告，让她重新回到所有人视线中。</p>
+              </div>
+            </div>
+
+            <div class="progress-block">
+              <div class="progress-meta">
+                <span id="progressLabel">已观看 12%</span>
+                <button id="favoriteButton" class="text-button" type="button">♡ 收藏</button>
+              </div>
+              <div class="progress-track">
+                <span id="progressValue" class="progress-value"></span>
+              </div>
+            </div>
+
+            <div class="cta-row">
+              <button id="continueButton" class="primary-button button-reset" type="button">
+                继续观看
+              </button>
+              <button id="nextButton" class="secondary-button button-reset" type="button">
+                下一集
+              </button>
+              <button id="unlockButton" class="pill-button button-reset" type="button">
+                解锁后续全集
+              </button>
+            </div>
+          </div>
+
+          <div class="tab-row">
+            <button class="tab active button-reset" type="button">推荐</button>
+            <button class="tab button-reset" type="button">在追</button>
+            <button class="tab button-reset" type="button">我的</button>
+          </div>
+
+          <section class="module">
+            <div class="module-heading">
+              <h2>选集</h2>
+              <span>前 6 集可试看</span>
+            </div>
+            <div id="episodeList" class="episode-grid"></div>
+          </section>
+
+          <section class="module">
+            <div class="module-heading">
+              <h2>猜你喜欢</h2>
+              <button id="switchDramaButton" class="text-button button-reset" type="button">
+                换一批
+              </button>
+            </div>
+            <div id="recommendationList" class="recommendation-list"></div>
+          </section>
+        </section>
+      </section>
+
+      <aside class="side-panel">
+        <section class="side-card">
+          <p class="eyebrow">继续观看</p>
+          <h2>最近进度</h2>
+          <p id="historyText">你已看到《晚风替身计划》第 1 集，完成度 12%。</p>
+        </section>
+
+        <section class="side-card">
+          <p class="eyebrow">账号权益</p>
+          <h2>解锁策略</h2>
+          <ul class="bullet-list">
+            <li>前 6 集免费试看</li>
+            <li>后续集数展示锁定态</li>
+            <li>点击“解锁后续全集”后可体验全量选集</li>
+          </ul>
+        </section>
+
+        <section class="side-card">
+          <p class="eyebrow">多端承接</p>
+          <h2>原型亮点</h2>
+          <ul class="bullet-list">
+            <li>官网负责品牌与内容导流</li>
+            <li>H5 适合社媒分享与落地页承接</li>
+            <li>App 追剧页聚焦连续播放与转化</li>
+          </ul>
+        </section>
+      </aside>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
